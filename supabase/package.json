@@ -1,0 +1,12 @@
+{
+  "name": "open-access-database",
+  "private": true,
+  "type": "module",
+  "description": "Tests for the Supabase migrations, run against an in-process Postgres (PGlite).",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.3.0"
+  }
+}
